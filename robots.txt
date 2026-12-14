@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://klevatess.github.io/kinkoverse/sitemap.xml
